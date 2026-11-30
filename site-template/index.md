@@ -51,5 +51,5 @@ This page collects the data structures and algorithms I implemented in **C++** i
 ---
 
 ## 💡 My favorite lab
+My favorite lab was Lab 7 because I enjoyed working with stacks and queues. The hardest part was implementing circular queues correctly. I learned how different data structures store and manage data.
 
-*Write 2–3 sentences: which lab did you like most, what was hard, and what did you learn?*
