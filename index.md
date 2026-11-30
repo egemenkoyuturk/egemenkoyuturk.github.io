@@ -1,5 +1,5 @@
 ---
-title: YOUR NAME
+title: Egemen KOYUTÜRK
 ---
 
 # Hi, I'm Egemen KOYUTÜRK 👋
